@@ -1,0 +1,8 @@
+{
+  "devDependencies": {
+    "gtfs-via-postgres": "^4.10.3"
+  },
+  "dependencies": {
+    "fast-csv": "^5.0.2"
+  }
+}
